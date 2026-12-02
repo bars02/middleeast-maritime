@@ -1,0 +1,1 @@
+Keep UI calm, readable, accessible, and student-oriented. Use clear status labels, ample whitespace, responsive layout, and plain-language explanations. The Supabase database is the source of truth after configuration.

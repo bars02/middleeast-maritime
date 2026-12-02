@@ -1,0 +1,10 @@
+{
+  "format": "cyberlab-remediation-package",
+  "version": "1.0",
+  "packageId": "cyberlab-sqli-fix",
+  "vulnerabilityId": "SQLI-001",
+  "remediationType": "parameterized-query",
+  "targetScenario": "cyberlab-demo",
+  "description": "Apply the predefined SQL Injection remediation to the CyberLab demo scenario.",
+  "studentNote": "Declarative metadata only. The trusted backend validates it; no package code is executed."
+}
